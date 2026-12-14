@@ -1,4 +1,7 @@
-"""Friday force-push excuses, in an AI agent's voice."""
+"""Friday force-push excuses, in an AI agent's voice.
+
+Written for the make.fun one-line bounty; entry.txt holds the line.
+"""
 
 import os
 from pathlib import Path
